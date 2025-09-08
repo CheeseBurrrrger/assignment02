@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#31473A"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="32dp"
+    tools:context=".MainActivity">
+    <EditText
+        android:id="@+id/field1"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginHorizontal="30dp"
+        android:layout_marginBottom="20dp"
+        android:background="@drawable/text_field_background"
+        android:hint="@string/masukkan_input_1"
+        android:inputType="text"
+        android:padding="16dp"
+        android:textColorHint="#757575"
+        android:textColor="@color/black"
+        android:textSize="16sp" />
+    <EditText
+        android:id="@+id/field2"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginHorizontal="30dp"
+        android:layout_marginBottom="52dp"
+        android:background="@drawable/text_field_background"
+        android:hint="@string/masukkan_input_2"
+        android:inputType="text"
+        android:padding="16dp"
+        android:textColorHint="#757575"
+        android:textColor="@color/black"
+        android:textSize="16sp" />
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/submit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/button_outline"
+        android:backgroundTint="@null"
+        android:text="@string/tekan_tombol_ini_untuk_output"
+        android:textColor="@color/white"
+        android:textStyle="bold"
+        android:paddingHorizontal="24dp"
+        android:layout_marginHorizontal="8dp"
+        android:paddingVertical="12dp" />
+</LinearLayout>
